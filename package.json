@@ -8,6 +8,7 @@
     "type": "git",
     "url": "https://github.com/SainBux-HadiSeelro/Aura_Atelier_Beaty_Parlours.git"
   },
+  "homepage": "https://aura-atelier-beaty-parlours-lyart.vercel.app/",
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",

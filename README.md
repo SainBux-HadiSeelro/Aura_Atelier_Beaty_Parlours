@@ -8,12 +8,15 @@
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Vite](https://img.shields.io/badge/Vite-6.2.0-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Google Gemini AI](https://img.shields.io/badge/Google_Gemini-2.5_Flash-8E75B2?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Online-brightgreen?style=for-the-badge&logo=vercel&logoColor=white)](https://aura-atelier-beaty-parlours-lyart.vercel.app/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 
 <br />
 
 **A cutting-edge, editorial luxury beauty salon web platform and client management portal.**  
 *Crafted for modern high-fashion aesthetics with interactive multi-step bookings and an intelligent 24/7 AI beauty concierge.*
+
+### 🔗 [👉 Launch Live Website: aura-atelier-beaty-parlours-lyart.vercel.app](https://aura-atelier-beaty-parlours-lyart.vercel.app/)
 
 [Explore Live Specs](SPECS.md) • [Report an Issue](https://github.com/SainBux-HadiSeelro/Aura_Atelier_Beaty_Parlours/issues) • [Portfolio Showcase](#-about-the-developer)
 
