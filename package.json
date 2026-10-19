@@ -1,7 +1,13 @@
 {
-  "name": "react-example",
+  "name": "aura-atelier-beauty-parlour",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Luxury Concept Beauty & Wellness Sanctuary with 24/7 AI Concierge and interactive booking",
+  "author": "SainBux Hadi Seelro",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SainBux-HadiSeelro/Aura_Atelier_Beaty_Parlours.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
@@ -30,7 +36,6 @@
     "autoprefixer": "^10.4.21",
     "tailwindcss": "^4.1.14",
     "tsx": "^4.21.0",
-    "typescript": "~5.8.2",
-    "vite": "^6.2.0"
+    "typescript": "~5.8.2"
   }
 }
